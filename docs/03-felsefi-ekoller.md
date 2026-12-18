@@ -1,5 +1,7 @@
 # 03 — Felsefi Ekoller, Edebiyat ve Stratejik Perspektifler
 
+![Felsefi Ekoller — Üç Elek ve Epistemik Berraklık](../gorseller/felsefi-ekoller.svg)
+
 ← [02 — Dinî Gelenekler](02-dini-gelenekler.md) | [Ana Sayfa](../README.md) | Sonraki: [04 — Evrimsel ve Sosyolojik Yaklaşımlar](04-evrimsel-ve-sosyolojik.md) →
 
 Felsefe tarihinde gıybet ve dedikodu yalnızca "günah" veya "ayıp" olarak değil; **zihinsel özerklik**, **insan onuru**, **epistemik sığlık**, **bastırılmış hınç** ve **güç/itibar yönetimi** eksenlerinde incelenmiştir.

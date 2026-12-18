@@ -1,5 +1,7 @@
 # 01 — Kavram Sözlüğü: Etimoloji ve Çok Dilli Karşılıklar
 
+![Kavram Sözlüğü — Sözün Sınırları ve Prizma](../gorseller/kavram-sozlugu.svg)
+
 ← [Ana Sayfaya Dön](../README.md) | Sonraki: [02 — Dinî Gelenekler](02-dini-gelenekler.md) →
 
 Günlük konuşmada "gıybet", "dedikodu", "iftira", "laf taşıma" ve "ifşa" çoğu zaman birbirinin yerine kullanılır. Oysa ahlak felsefesi, hukuk ve sosyoloji bu eylemleri **doğruluk**, **niyet**, **muhatabın yokluğu** ve **kamu yararı** eksenlerinde keskin sınırlarla ayırır.

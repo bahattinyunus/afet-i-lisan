@@ -1,5 +1,7 @@
 # 04 — Evrimsel Psikoloji, Antropoloji ve İşlevselci Yaklaşımlar
 
+![Evrimsel ve Sosyolojik Yaklaşımlar — Dunbar Çemberi](../gorseller/evrimsel-sosyolojik.svg)
+
 ← [03 — Felsefi Ekoller](03-felsefi-ekoller.md) | [Ana Sayfa](../README.md) | Sonraki: [05 — Hukuk ve Dijital Çağ](05-hukuk-ve-dijital-cag.md) →
 
 Gıybet ve dedikodu yalnızca "bireysel bir ahlak arızası" olsaydı, insanlık tarihi boyunca tüm kültürlerde bu denli kalıcı ve yaygın kalamayabilirdi. Evrimsel psikoloji, antropoloji ve sosyal psikoloji bu olguyu yargılamadan; **uyum işlevi, iş birliği maliyeti ve bilgi ekonomisi** açısından inceler.

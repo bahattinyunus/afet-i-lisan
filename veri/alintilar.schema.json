@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/bahattinyunus/afet-i-lisan/blob/main/veri/alintilar.schema.json",
+  "title": "Âfet-i Lisân Alıntı Veri Seti Şeması",
+  "description": "veri/alintilar.json dosyasının yapısal ve epistemik etiketleme doğrulama şeması.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "surum",
+    "lisans",
+    "dil",
+    "aciklama",
+    "etiket_tanimlari",
+    "kayitlar"
+  ],
+  "properties": {
+    "surum": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "description": "Semantik sürüm numarası (ör. 1.1.0)."
+    },
+    "lisans": {
+      "type": "string",
+      "const": "CC-BY-SA-4.0"
+    },
+    "dil": {
+      "type": "string",
+      "const": "tr"
+    },
+    "aciklama": {
+      "type": "string",
+      "minLength": 10
+    },
+    "etiket_tanimlari": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["BİRİNCİL", "KAVRAMSAL", "ATIF", "AMPİRİK"],
+      "properties": {
+        "BİRİNCİL": { "type": "string", "minLength": 10 },
+        "KAVRAMSAL": { "type": "string", "minLength": 10 },
+        "ATIF": { "type": "string", "minLength": 10 },
+        "AMPİRİK": { "type": "string", "minLength": 10 }
+      }
+    },
+    "kayitlar": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/kayit"
+      }
+    }
+  },
+  "$defs": {
+    "kayit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "etiket",
+        "kategori",
+        "alt_kategori",
+        "yazar_veya_kaynak",
+        "eser_veya_referans",
+        "metin",
+        "kavramlar",
+        "not"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(isl|yah|hri|bud|hin|kon|fel|edb|evr|str|huk)-\\d{3}$",
+          "description": "Depo genelinde benzersiz kısa ön ek + 3 basamaklı numara."
+        },
+        "etiket": {
+          "type": "string",
+          "enum": ["BİRİNCİL", "KAVRAMSAL", "ATIF", "AMPİRİK"]
+        },
+        "kategori": {
+          "type": "string",
+          "enum": [
+            "dini-gelenek",
+            "felsefe",
+            "edebiyat",
+            "evrimsel-sosyolojik",
+            "stratejik",
+            "hukuk"
+          ]
+        },
+        "alt_kategori": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "minLength": 2
+        },
+        "yazar_veya_kaynak": {
+          "type": "string",
+          "minLength": 2
+        },
+        "eser_veya_referans": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metin": {
+          "type": "string",
+          "minLength": 15
+        },
+        "kavramlar": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 2,
+            "pattern": "^[^A-ZÇĞİÖŞÜ\\s]+$"
+          }
+        },
+        "not": {
+          "type": ["string", "null"]
+        }
+      }
+    }
+  }
+}

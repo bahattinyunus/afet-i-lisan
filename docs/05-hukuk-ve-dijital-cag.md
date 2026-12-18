@@ -1,6 +1,8 @@
 # 05 — Hukuk ve Dijital Çağ
 
-← [04 — Evrimsel ve Sosyolojik Yaklaşımlar](04-evrimsel-ve-sosyolojik.md) | [Ana Sayfa](../README.md)
+![Hukuk ve Dijital Çağ — Geçici Fısıltıdan Kalıcı Kayda](../gorseller/hukuk-ve-dijital-cag.jpg)
+
+← [04 — Evrimsel ve Sosyolojik Yaklaşımlar](04-evrimsel-ve-sosyolojik.md) | [Ana Sayfa](../README.md) | Sonraki: [06 — Pratik Rehber](06-pratik-rehber-ve-karsilastirma.md) →
 
 > **Not:** Bu bölüm yalnızca kavramsal ve karşılaştırmalı bilgilendirme amaçlıdır; **hukuki tavsiye niteliği taşımaz.** Somut olaylarda hukuki sınırlar ve meşru istisnalar yargı çevresine ve güncel mevzuata/içtihatlara göre değişiklik gösterebilir.
 

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Âfet-i Lisân — Küresel Söz Etiği ve Gıybet Arşivi</title>
+  <meta name="description" content="Farklı dinî, felsefi, edebi, antropolojik, evrimsel, stratejik ve hukuki geleneklerde gıybet, dedikodu, iftira ve söz etiği üzerine açık kaynak arşiv ve etkileşimli söz filtresi.">
+  <meta property="og:title" content="Âfet-i Lisân — Küresel Söz Etiği Arşivi">
+  <meta property="og:description" content="Epistemik etiketli, çok disiplinli gıybet ve söz etiği arşivi, karşılaştırmalı matris ve etkileşimli Söz Filtresi.">
+  <meta property="og:image" content="gorseller/hero-banner.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="gorseller/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#ust" class="brand" aria-label="Âfet-i Lisân ana sayfa">
+        <img src="gorseller/favicon.svg" alt="" width="28" height="28">
+        <span>Âfet-i Lisân</span>
+      </a>
+      <nav class="main-nav" aria-label="Ana gezinme">
+        <a href="#arsiv">Arşiv</a>
+        <a href="#soz-filtresi">Söz Filtresi</a>
+        <a href="#matris">Matris &amp; Sözlük</a>
+        <a href="#incelemeler">İncelemeler</a>
+        <a href="#istatistikler">Dağılım</a>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Temayı değiştir" title="Açık / koyu tema">
+          <span class="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <a class="gh-link" href="https://github.com/bahattinyunus/afet-i-lisan" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="ust">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Açık Kaynak &bull; Disiplinlerarası &bull; Epistemik Etiketli</p>
+          <h1>Âfet-i Lisân</h1>
+          <p class="lead">
+            Dinî, felsefi, edebi, evrimsel, sosyolojik, stratejik ve hukuki geleneklerde
+            <strong>gıybet</strong>, <strong>dedikodu</strong>, <strong>iftira</strong> ve
+            <strong>söz etiği</strong> üzerine kaynak disiplinli küresel arşiv.
+          </p>
+          <div class="hero-cta">
+            <a href="#arsiv" class="btn btn-primary">Arşivi Keşfet</a>
+            <a href="#soz-filtresi" class="btn btn-ghost">Söz Filtresini Dene</a>
+          </div>
+          <dl class="hero-stats" aria-label="Veri seti özeti">
+            <div>
+              <dt>Etiketli Kayıt</dt>
+              <dd id="statTotal">—</dd>
+            </div>
+            <div>
+              <dt>Gelenek &amp; Disiplin</dt>
+              <dd>12+</dd>
+            </div>
+            <div>
+              <dt>Benzersiz Kavram</dt>
+              <dd id="statConcepts">—</dd>
+            </div>
+            <div>
+              <dt>Sürüm</dt>
+              <dd id="statVersion">—</dd>
+            </div>
+          </dl>
+        </div>
+        <figure class="hero-visual">
+          <img src="gorseller/hero-banner.jpg" alt="Antik pirinç kalem, adalet terazisi ve mürekkep halkaları — Âfet-i Lisân">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Günün Kaydı -->
+    <section class="section spotlight-section" aria-labelledby="spotlightHeading">
+      <div class="container">
+        <div class="spotlight-card">
+          <div class="spotlight-top">
+            <div>
+              <span class="eyebrow" id="spotlightHeading">Günün Kaydı</span>
+              <span id="spotlightBadge" class="badge"></span>
+            </div>
+            <div class="spotlight-actions">
+              <button id="randomQuoteBtn" class="btn btn-sm btn-ghost" type="button">Rastgele Kayıt</button>
+              <button id="copySpotlightBtn" class="btn btn-sm btn-ghost" type="button">Kopyala</button>
+            </div>
+          </div>
+          <blockquote id="spotlightText" class="spotlight-quote">Yükleniyor…</blockquote>
+          <p id="spotlightMeta" class="spotlight-meta"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Etkileşimli Arşiv -->
+    <section id="arsiv" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Ara &amp; Filtrele</p>
+            <h2>Alıntı ve Analiz Arşivi</h2>
+          </div>
+          <p class="section-desc">
+            Her kayıt dört epistemik etiketten biriyle işaretlenir:
+            <strong>BİRİNCİL</strong> (doğrudan kaynak), <strong>KAVRAMSAL</strong> (tez özeti),
+            <strong>ATIF</strong> (kaynağı tartışmalı/apokrif) ve <strong>AMPİRİK</strong> (araştırma bulgusu).
+          </p>
+        </div>
+
+        <div class="controls-panel">
+          <div class="search-row">
+            <label class="sr-only" for="searchInput">Arşivde ara</label>
+            <input id="searchInput" type="search" placeholder="Yazar, eser, kavram veya metin içinde ara… (ör. itibar, parrhesia, TCK 125)" autocomplete="off">
+            <select id="categorySelect" aria-label="Kategori filtresi">
+              <option value="">Tüm Kategoriler</option>
+              <option value="dini-gelenek">Dinî Gelenek</option>
+              <option value="felsefe">Felsefe</option>
+              <option value="edebiyat">Edebiyat</option>
+              <option value="evrimsel-sosyolojik">Evrimsel &amp; Sosyolojik</option>
+              <option value="stratejik">Stratejik</option>
+              <option value="hukuk">Hukuk &amp; Dijital Çağ</option>
+            </select>
+            <select id="sortSelect" aria-label="Sıralama">
+              <option value="default">Sıralama: Varsayılan</option>
+              <option value="author">Yazar (A–Z)</option>
+              <option value="category">Kategori</option>
+              <option value="tag">Etiket</option>
+            </select>
+          </div>
+
+          <div class="tag-filter-row" role="group" aria-label="Epistemik etiket filtresi">
+            <button class="pill is-active" data-tag="" type="button">Tümü</button>
+            <button class="pill pill-birincil" data-tag="BİRİNCİL" type="button" title="Doğrudan metin/hüküm">BİRİNCİL</button>
+            <button class="pill pill-kavramsal" data-tag="KAVRAMSAL" type="button" title="Yerleşik tez özeti">KAVRAMSAL</button>
+            <button class="pill pill-atif" data-tag="ATIF" type="button" title="Kaynağı tartışmalı veya apokrif">ATIF</button>
+            <button class="pill pill-ampirik" data-tag="AMPİRİK" type="button" title="Gözlemsel/deneysel bulgu">AMPİRİK</button>
+            <button id="clearFiltersBtn" class="link-reset" type="button" hidden>Filtreleri Temizle</button>
+          </div>
+
+          <div id="activeConceptBar" class="active-concept" hidden>
+            <span>Seçili kavram: <strong id="activeConceptLabel"></strong></span>
+            <button id="clearConceptBtn" type="button" aria-label="Kavram filtresini kaldır">&times;</button>
+          </div>
+
+          <p class="result-count"><strong id="resultCount">0</strong> kayıt gösteriliyor</p>
+        </div>
+
+        <div id="archiveGrid" class="archive-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Etkileşimli Söz Filtresi -->
+    <section id="soz-filtresi" class="section alt-surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Karar Aracı</p>
+            <h2>Söz Filtresi: Gıybet mi, Meşru Bilgi mi?</h2>
+          </div>
+          <p class="section-desc">
+            Üç Elek Testi, <em>Lashon Hara (To'elet)</em>, İmam Nevevî'nin 6 istisnası, epistemik doğrulama ve modern <em>whistleblowing</em> ilkelerinin etkileşimli sentezi.
+          </p>
+        </div>
+
+        <div class="wizard-card" id="wizardCard">
+          <div class="wizard-progress">
+            <span id="wizardStepLabel">Adım 1</span>
+            <div class="wizard-trail" id="wizardTrail"></div>
+          </div>
+          <div id="wizardBody"></div>
+          <div class="wizard-footer">
+            <button id="wizardBackBtn" class="btn btn-sm btn-ghost" type="button" hidden>&larr; Önceki Adım</button>
+            <button id="wizardResetBtn" class="btn btn-sm btn-ghost" type="button" hidden>Baştan Başla</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Matris & Kavram Sözlüğü -->
+    <section id="matris" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Karşılaştırmalı Bakış</p>
+            <h2>Kavram Sözlüğü ve Küresel Matris</h2>
+          </div>
+          <div class="tab-group" role="tablist" aria-label="Tablo seçimi">
+            <button class="tab-btn is-active" role="tab" aria-selected="true" data-tab="concepts" type="button">Kavram Sözlüğü</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="matrix" type="button">Küresel Matris</button>
+          </div>
+        </div>
+
+        <div id="conceptsPanel" class="table-wrap" role="tabpanel">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Kavram</th>
+                <th>Köken / Gelenek</th>
+                <th>Doğru Olması Şart mı?</th>
+                <th>Temel Özellik</th>
+              </tr>
+            </thead>
+            <tbody id="conceptsTbody"></tbody>
+          </table>
+        </div>
+
+        <div id="matrixPanel" class="table-wrap" role="tabpanel" hidden>
+          <div class="matrix-filters">
+            <button class="pill is-active" data-mfilter="" type="button">Tümü</button>
+            <button class="pill" data-mfilter="yes" type="button">Doğru bilgi de yasak</button>
+            <button class="pill" data-mfilter="no" type="button">Hayır / işlevsel</button>
+            <button class="pill" data-mfilter="mixed" type="button">Durumsal / kısmen</button>
+          </div>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Gelenek / Disiplin</th>
+                <th>Temel Kavram</th>
+                <th>Doğru Bilgi de Yasak mı?</th>
+                <th>Temel Perspektif</th>
+                <th>Meşru İstisna / Sınır</th>
+              </tr>
+            </thead>
+            <tbody id="matrixTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tematik İncelemeler -->
+    <section id="incelemeler" class="section alt-surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Derinlemesine Okuma</p>
+            <h2>Tematik İnceleme Bölümleri</h2>
+          </div>
+          <p class="section-desc">Her bölüm ilgili geleneklerin kaynaklarını, kavramsal sınırlarını ve güncel tartışmalarını ayrıntılı biçimde ele alır.</p>
+        </div>
+
+        <div class="chapters-grid">
+          <article class="chapter-card">
+            <img src="gorseller/kavram-sozlugu.svg" alt="Kavram Sözlüğü — prizma illüstrasyonu" loading="lazy">
+            <div class="chapter-body">
+              <span class="chapter-num">01</span>
+              <h3>Kavram Sözlüğü</h3>
+              <p>Gıybet, bühtan, nemime, <em>lashon hara</em>, <em>detraction</em>, <em>gerede</em> ve <em>kageguchi</em> ayrımları.</p>
+              <a href="docs/01-kavram-sozlugu.md">Belgeyi Oku &rarr;</a>
+            </div>
+          </article>
+          <article class="chapter-card">
+            <img src="gorseller/dini-gelenekler.svg" alt="Dinî Gelenekler — ortak geometrik illüstrasyon" loading="lazy">
+            <div class="chapter-body">
+              <span class="chapter-num">02</span>
+              <h3>Dinî Gelenekler</h3>
+              <p>İslam, Yahudilik, Hristiyanlık, Budizm, Hinduizm, Tamil, Konfüçyüsçülük ve Taoculuk.</p>
+              <a href="docs/02-dini-gelenekler.md">Belgeyi Oku &rarr;</a>
+            </div>
+          </article>
+          <article class="chapter-card">
+            <img src="gorseller/felsefi-ekoller.svg" alt="Felsefi Ekoller — üç elek illüstrasyonu" loading="lazy">
+            <div class="chapter-body">
+              <span class="chapter-num">03</span>
+              <h3>Felsefi Ekoller &amp; Edebiyat</h3>
+              <p>Antik Stoacılık ve Aristoteles'ten Kant, Heidegger, Foucault ve klasik edebiyata.</p>
+              <a href="docs/03-felsefi-ekoller.md">Belgeyi Oku &rarr;</a>
+            </div>
+          </article>
+          <article class="chapter-card">
+            <img src="gorseller/evrimsel-sosyolojik.svg" alt="Evrimsel ve Sosyolojik Yaklaşımlar — Dunbar çemberi" loading="lazy">
+            <div class="chapter-body">
+              <span class="chapter-num">04</span>
+              <h3>Evrimsel &amp; Sosyolojik</h3>
+              <p>Dunbar, Harari, Gluckman, Paine, Elias &amp; Scotson, Feinberg &amp; Willer ve Robbins &amp; Karan.</p>
+              <a href="docs/04-evrimsel-ve-sosyolojik.md">Belgeyi Oku &rarr;</a>
+            </div>
+          </article>
+          <article class="chapter-card">
+            <img src="gorseller/hukuk-ve-dijital-cag.jpg" alt="Hukuk ve Dijital Çağ — fısıltıdan kalıcı kayda" loading="lazy">
+            <div class="chapter-body">
+              <span class="chapter-num">05</span>
+              <h3>Hukuk &amp; Dijital Çağ</h3>
+              <p>TCK 125–267, Common Law, AİHS, GDPR unutulma hakkı, iptal kültürü ve <em>whistleblowing</em>.</p>
+              <a href="docs/05-hukuk-ve-dijital-cag.md">Belgeyi Oku &rarr;</a>
+            </div>
+          </article>
+          <article class="chapter-card">
+            <img src="gorseller/pratik-rehber.svg" alt="Pratik Rehber — etik pusula illüstrasyonu" loading="lazy">
+            <div class="chapter-body">
+              <span class="chapter-num">06</span>
+              <h3>Pratik Rehber</h3>
+              <p>Gıybet anında 7 somut tepki, <em>parrhesia</em> farkı, iş yeri iletişimi ve onarım adımları.</p>
+              <a href="docs/06-pratik-rehber-ve-karsilastirma.md">Belgeyi Oku &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- İstatistikler -->
+    <section id="istatistikler" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Veri Şeffaflığı</p>
+            <h2>Veri Seti Dağılımı</h2>
+          </div>
+          <p class="section-desc">Herhangi bir çubuğa veya kavram etiketine tıklayarak arşivi doğrudan o gruba göre filtreleyebilirsiniz.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-box">
+            <h3>Epistemik Etiketler</h3>
+            <div id="chartTags" class="bar-list"></div>
+          </div>
+          <div class="stat-box">
+            <h3>Kategoriler</h3>
+            <div id="chartCategories" class="bar-list"></div>
+          </div>
+          <div class="stat-box">
+            <h3>En Sık Kavramlar</h3>
+            <div id="chartConcepts" class="concept-cloud"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Âfet-i Lisân</strong> &mdash;
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+        lisansı ile açık kaynak.
+        <p class="footer-note">Hukuk bölümleri bilgilendirme amaçlıdır; hukuki tavsiye niteliği taşımaz.</p>
+      </div>
+      <div class="footer-links">
+        <a href="veri/alintilar.json">JSON Veri Seti</a>
+        <a href="CONTRIBUTING.md">Katkı Rehberi</a>
+        <a href="https://github.com/bahattinyunus/afet-i-lisan" target="_blank" rel="noopener">GitHub Deposu</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="veri/alintilar.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

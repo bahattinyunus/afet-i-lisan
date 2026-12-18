@@ -1,0 +1,60 @@
+name: Yeni Alıntı / Kayıt Önerisi
+description: Âfet-i Lisân veri setine veya belgelerine kaynaklı bir kayıt önerin.
+title: "[Kayıt Önerisi] "
+labels: ["yeni-kayit"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Katkınız için teşekkürler! Lütfen `CONTRIBUTING.md` dosyasındaki epistemik etiketleme kurallarına uyun.
+        İnternette dolaşan ama birincil metinde doğrulanmayan sözler için mutlaka `ATIF` etiketini seçin.
+  - type: dropdown
+    id: etiket
+    attributes:
+      label: Epistemik Etiket
+      description: Kaydın kaynak türünü seçin.
+      options:
+        - BİRİNCİL
+        - KAVRAMSAL
+        - ATIF
+        - AMPİRİK
+    validations:
+      required: true
+  - type: dropdown
+    id: kategori
+    attributes:
+      label: Ana Kategori
+      options:
+        - dini-gelenek
+        - felsefe
+        - edebiyat
+        - evrimsel-sosyolojik
+        - stratejik
+        - hukuk
+    validations:
+      required: true
+  - type: input
+    id: yazar
+    attributes:
+      label: Yazar veya Kaynak
+      placeholder: Ör. Michel Foucault
+    validations:
+      required: true
+  - type: input
+    id: eser
+    attributes:
+      label: Eser, Bölüm veya Madde
+      placeholder: Ör. Discourse and Truth (1983)
+    validations:
+      required: true
+  - type: textarea
+    id: metin
+    attributes:
+      label: Alıntı veya Kavramsal Özet
+      placeholder: Metni buraya yazın...
+    validations:
+      required: true
+  - type: textarea
+    id: not
+    attributes:
+      label: Çeviri, Bağlam veya Kaynak Şerhi (İsteğe bağlı)

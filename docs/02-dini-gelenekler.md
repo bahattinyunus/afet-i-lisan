@@ -1,5 +1,7 @@
 # 02 — Dinî ve Kadim Geleneklerde Söz Etiği
 
+![Dinî ve Kadim Gelenekler — Ortak Sükût ve Ölçü](../gorseller/dini-gelenekler.svg)
+
 ← [01 — Kavram Sözlüğü](01-kavram-sozlugu.md) | [Ana Sayfa](../README.md) | Sonraki: [03 — Felsefi Ekoller](03-felsefi-ekoller.md) →
 
 Dünyanın başlıca dinî ve kadim gelenekleri, aralarında köklü teolojik farklar bulunmasına rağmen bir noktada dikkat çekici biçimde birleşir: **Bir bilginin doğru olması, onu başkasına aktarmak için tek başına yeterli değildir.** Ayrıca bu gelenekler mutlak bir suskunluk dayatmaz; gerçek bir zararı önlemek veya adaleti sağlamak için kontrollü istisnalar tanımlar.

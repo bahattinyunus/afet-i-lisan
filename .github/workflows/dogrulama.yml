@@ -1,0 +1,27 @@
+name: Veri Seti ve Bağlantı Doğrulama
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  dogrula:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: JSON şema, UTF-8, Markdown bağlantıları ve JS senkronunu doğrula
+        run: python araclar/dogrula.py --check-js
+
+      - name: CLI arama aracı duman testi
+        run: |
+          python araclar/ara.py --istatistik
+          python araclar/ara.py --gunun-sozu --json > /dev/null

@@ -38,7 +38,8 @@ Eklenen her alıntı, özet, hukuki hüküm veya araştırma bulgusu **zorunlu o
 * `docs/03-felsefi-ekoller.md` — Antik ve modern felsefe, edebiyat, atasözleri ve stratejik bakışlar.
 * `docs/04-evrimsel-ve-sosyolojik.md` — Evrimsel psikoloji, antropoloji ve işlevselci araştırmalar.
 * `docs/05-hukuk-ve-dijital-cag.md` — Ulusal/uluslararası hukuk, gizlilik, iptal kültürü ve *whistleblowing*.
-* `veri/alintilar.json` — Makine tarafından okunabilir, etiketli ve filtrelenebilir veri seti.
+* `docs/06-pratik-rehber-ve-karsilastirma.md` — Günlük tepkiler, *parrhesia* karşılaştırması, kurumsal iletişim ve onarım.
+* `veri/alintilar.json` — Makine tarafından okunabilir, etiketli ve filtrelenebilir veri seti (doğrulama şeması: `veri/alintilar.schema.json`).
 
 ---
 
@@ -74,10 +75,12 @@ Veri setine yeni bir kayıt eklerken aşağıdaki JSON yapısını koruyun (dosy
 
 1. Depoyu *fork* edin ve anlamlı bir dal (*branch*) açın (ör. `docs/yeni-kavram-ekle` veya `veri/yeni-alinti`).
 2. Değişikliğinizi ilgili `docs/` dosyasına ve uygunsa `veri/alintilar.json` dosyasına ekleyin.
-3. PR açmadan önce:
-   * `veri/alintilar.json` dosyasının geçerli JSON olduğunu doğrulayın.
-   * Tüm `id` değerlerinin benzersiz ve `etiket` değerlerinin geçerli olduğunu kontrol edin.
-   * Markdown başlıklarını, tabloları ve göreli dosya bağlantılarını gözden geçirin.
+3. PR açmadan önce doğrulama aracını çalıştırın (`veri/alintilar.json` değiştiyse `--sync-js` ile `veri/alintilar.js` dosyasını da güncelleyin):
+   ```bash
+   python araclar/dogrula.py --sync-js
+   python araclar/dogrula.py --check-js
+   ```
+   Bu komut JSON geçerliliğini, benzersiz `id` ve geçerli `etiket` değerlerini, UTF-8 kodlamasını ve tüm göreli Markdown bağlantıları ile görsellerini otomatik denetler.
 4. Anlaşılır bir *commit* mesajı kullanın (ör. `docs: Japonca söz etiği kavramı eklendi`, `veri: Epiktetos kaydı güncellendi`).
 5. PR açıklamasında eklediğiniz içeriğin **birincil kaynağını** ve **neden bu etiketi seçtiğinizi** kısaca belirtin.
 
