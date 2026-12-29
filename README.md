@@ -425,3 +425,10 @@ Bu içerik **[CC BY-SA 4.0](LICENSE)** ([Creative Commons özet sayfası](https:
   git clone https://github.com/bahattinyunus/afet-i-lisan.git
   cd afet-i-lisan
   ```
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
